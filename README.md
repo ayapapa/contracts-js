@@ -234,19 +234,19 @@ The following is an example using `VERIFY()`, but the same principle applies to 
 VERIFY(condition, message, ErrorClass) 
   => if (condition === false) throw new ErrorClass(message)
 
-VERIFY(condition, message:, { hoge: "hello" })
+VERIFY(condition, message, ErrorClass, { hoge: "hello" })
   => if (condition === false) throw new ErrorClass(message, { hoge: "hello" })
 
-VERIFY(condition, message, ["hello", 1234]) 
+VERIFY(condition, message, ErrorClass, ["hello", 1234]) 
   => if (condition === false), throw new ErrorClass(message, ...["hello", 1234])
 
-VERIFY(condition, message, { hoge: "hello" }, { hogehoge: 123 }) 
+VERIFY(condition, message, ErrorClass, { hoge: "hello" }, { hogehoge: 123 }) 
   => if (condition === false) throw Object.asigne(new ErrorClass(message, { hoge: "hello" }), { hogehoge: 123 })
 
-VERIFY(condition, message, ["hello", 1234], { hogehoge: 123 }) 
+VERIFY(condition, message, ErrorClass, ["hello", 1234], { hogehoge: 123 }) 
   => if (condition === false) throw Object.asigne(new ErrorClass(message, ...["hello", 1234]), { hogehoge: 123 })
 
-VERIFY(condition, message, null, { hogehoge: 123 }) 
+VERIFY(condition, message, ErrorClass, undefined, { hogehoge: 123 }) 
   => if (condition === false) throw Object.asigne(new ErrorClass(message), { hogehoge: 123 })
 ```
 
