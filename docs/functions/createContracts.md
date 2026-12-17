@@ -8,7 +8,7 @@
 
 > **createContracts**(`config?`): *typeof* [`ContractsImpl`](../api/ContractsImpl.md)
 
-Defined in: [lib/Contracts.ts:73](https://github.com/ayapapa/contracts-js/blob/55452eab23514d346f370ec18c7988b63f7d60a6/src/lib/Contracts.ts#L73)
+Defined in: [lib/Contracts.ts:73](https://github.com/ayapapa/contracts-js/blob/f39c923beceacf5ef830a45e8ded0147e2e5b3a0/src/lib/Contracts.ts#L73)
 
 Create a contract object that does not share static fields with other contracts.
 

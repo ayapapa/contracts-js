@@ -6,9 +6,9 @@
 
 # Type Alias: ErrorClassType\<T\>
 
-> **ErrorClassType**\<`T`\> = (...`args`) => `T`
+> **ErrorClassType**\<`T`\> = new (...`args`) => `T`
 
-Defined in: [lib/Contracts.ts:16](https://github.com/ayapapa/contracts-js/blob/55452eab23514d346f370ec18c7988b63f7d60a6/src/lib/Contracts.ts#L16)
+Defined in: [lib/Contracts.ts:16](https://github.com/ayapapa/contracts-js/blob/f39c923beceacf5ef830a45e8ded0147e2e5b3a0/src/lib/Contracts.ts#L16)
 
 Type of the custom error class type.
 

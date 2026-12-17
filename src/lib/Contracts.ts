@@ -75,10 +75,7 @@ export function createContracts(config: Config = defaultConf) {
   /** Current config. */
   const currentConf: Required<Config> = { ...defaultConf, ...config };
 
-  /**
-   * @param isOk 
-   * @returns 
-   */
+  /** @internal */
   const evaluate = (isOk: IsOk): boolean => {
     return typeof isOk === 'function' ? isOk() : isOk;
   }
@@ -96,8 +93,8 @@ export function createContracts(config: Config = defaultConf) {
    * - When ErrorClass is null,
    *   logs the failure message instead of throwing.
    * 
-   * @param isOk  Condition value(`boolean`) or callback function whit return `boolean`.
    * @param prefix  Contract type prefix used in the error message.
+   * @param isOk  Condition value(`boolean`) or callback function whit return `boolean`.
    * @param ngMsg Failure message.
    * @param ErrorClass  Error constructor used when the check fails.
    * @param eParams Parameter options following the message passed to the Error constructor.
@@ -145,8 +142,8 @@ export function createContracts(config: Config = defaultConf) {
 
   /**
    * Debug-only contract evaluation logic.
-   * @param isOk  Condition value(`boolean`) or callback function whit return `boolean`.
    * @param prefix  Contract type prefix used in the error message.
+   * @param isOk  Condition value(`boolean`) or callback function whit return `boolean`.
    * @param ngMsg Failure message.
    * @param ErrorClass  Error constructor used when the check fails.
    * @param eParams Parameter options following the message passed to the Error constructor.
