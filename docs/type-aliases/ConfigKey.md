@@ -8,6 +8,6 @@
 
 > **ConfigKey** = keyof [`Config`](../interfaces/Config.md)
 
-Defined in: [lib/Contracts.ts:50](https://github.com/ayapapa/contracts-js/blob/f39c923beceacf5ef830a45e8ded0147e2e5b3a0/src/lib/Contracts.ts#L50)
+Defined in: [lib/Contracts.ts:47](https://github.com/ayapapa/contracts-js/blob/a775ac51bc85d38aa8b9d097383e4b0d4310f207/src/lib/Contracts.ts#L47)
 
 Type of `Config`'s key.

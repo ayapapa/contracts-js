@@ -6,7 +6,7 @@
 
 # Interface: Config
 
-Defined in: [lib/Contracts.ts:23](https://github.com/ayapapa/contracts-js/blob/f39c923beceacf5ef830a45e8ded0147e2e5b3a0/src/lib/Contracts.ts#L23)
+Defined in: [lib/Contracts.ts:20](https://github.com/ayapapa/contracts-js/blob/a775ac51bc85d38aa8b9d097383e4b0d4310f207/src/lib/Contracts.ts#L20)
 
 Configuration
 
@@ -16,7 +16,7 @@ Configuration
 
 > `optional` **debug?**: `boolean`
 
-Defined in: [lib/Contracts.ts:29](https://github.com/ayapapa/contracts-js/blob/f39c923beceacf5ef830a45e8ded0147e2e5b3a0/src/lib/Contracts.ts#L29)
+Defined in: [lib/Contracts.ts:26](https://github.com/ayapapa/contracts-js/blob/a775ac51bc85d38aa8b9d097383e4b0d4310f207/src/lib/Contracts.ts#L26)
 
 Debug mode state.
 If `true`, `debug_mode`(internal state) is enabled; otherwise, it is disabled.
@@ -28,7 +28,7 @@ Default is `false`.
 
 > `optional` **logger?**: [`LogProvider`](../type-aliases/LogProvider.md)
 
-Defined in: [lib/Contracts.ts:37](https://github.com/ayapapa/contracts-js/blob/f39c923beceacf5ef830a45e8ded0147e2e5b3a0/src/lib/Contracts.ts#L37)
+Defined in: [lib/Contracts.ts:34](https://github.com/ayapapa/contracts-js/blob/a775ac51bc85d38aa8b9d097383e4b0d4310f207/src/lib/Contracts.ts#L34)
 
 External logger.
 If specified, it is used instead of the standard logger, `console`.
@@ -41,7 +41,7 @@ Default is `console`.
 
 > `optional` **returnType?**: `"boolean"` \| `"void"`
 
-Defined in: [lib/Contracts.ts:46](https://github.com/ayapapa/contracts-js/blob/f39c923beceacf5ef830a45e8ded0147e2e5b3a0/src/lib/Contracts.ts#L46)
+Defined in: [lib/Contracts.ts:43](https://github.com/ayapapa/contracts-js/blob/a775ac51bc85d38aa8b9d097383e4b0d4310f207/src/lib/Contracts.ts#L43)
 
 The return type of the evaluation method.<br>
 When `void` is specified as the return type and debug mode is off,

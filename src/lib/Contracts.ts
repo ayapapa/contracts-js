@@ -12,10 +12,7 @@ export type IsOk = boolean | (() => boolean);
 /**
  * Type of the custom error class type.
  */
-//export type ErrorClassType = new (...args: any[]) => Error;
-export type ErrorClassType<T extends Error = Error> = {
-  new (...args: any[]): T;
-};
+export type ErrorClassType<T extends Error = Error> = new (...args: any[]) => T;
 
 /**
  * Configuration

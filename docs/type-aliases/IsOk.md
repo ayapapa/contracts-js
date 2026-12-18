@@ -8,6 +8,6 @@
 
 > **IsOk** = `boolean` \| (() => `boolean`)
 
-Defined in: [lib/Contracts.ts:10](https://github.com/ayapapa/contracts-js/blob/f39c923beceacf5ef830a45e8ded0147e2e5b3a0/src/lib/Contracts.ts#L10)
+Defined in: [lib/Contracts.ts:10](https://github.com/ayapapa/contracts-js/blob/a775ac51bc85d38aa8b9d097383e4b0d4310f207/src/lib/Contracts.ts#L10)
 
 Type of the condition.

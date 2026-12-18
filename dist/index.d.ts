@@ -9,9 +9,7 @@ type IsOk = boolean | (() => boolean);
 /**
  * Type of the custom error class type.
  */
-type ErrorClassType<T extends Error = Error> = {
-    new (...args: any[]): T;
-};
+type ErrorClassType<T extends Error = Error> = new (...args: any[]) => T;
 /**
  * Configuration
  */

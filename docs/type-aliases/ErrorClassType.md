@@ -8,7 +8,7 @@
 
 > **ErrorClassType**\<`T`\> = new (...`args`) => `T`
 
-Defined in: [lib/Contracts.ts:16](https://github.com/ayapapa/contracts-js/blob/f39c923beceacf5ef830a45e8ded0147e2e5b3a0/src/lib/Contracts.ts#L16)
+Defined in: [lib/Contracts.ts:15](https://github.com/ayapapa/contracts-js/blob/a775ac51bc85d38aa8b9d097383e4b0d4310f207/src/lib/Contracts.ts#L15)
 
 Type of the custom error class type.
 
